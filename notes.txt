@@ -1,3 +1,7 @@
 This is my first note in this project.
 I'm learning how to use Git and GitHub together.
 This will be my initial commit.
+
+UPDATE: I've now connected this repository to GitHub!
+This is my second commit with additional content.
+Git and GitHub integration is working perfectly.
